@@ -1,0 +1,184 @@
+{
+  "_links": {
+    "self": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/legoat-jamess/statistics?namespace=profile-forever-us"
+    }
+  },
+  "health": 4015,
+  "power": 3475,
+  "power_type": {
+    "key": {
+      "href": "https://us.api.blizzard.com/data/wow/power-type/0?namespace=static-1.60.1_70399-forever-us"
+    },
+    "name": "Mana",
+    "id": 0
+  },
+  "speed": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+  },
+  "strength": {
+    "base": 91,
+    "effective": 211
+  },
+  "agility": {
+    "base": 49,
+    "effective": 76
+  },
+  "intellect": {
+    "base": 84,
+    "effective": 149
+  },
+  "stamina": {
+    "base": 97,
+    "effective": 201
+  },
+  "melee_crit": {
+    "rating_bonus": 8.5,
+    "value": 20.0608,
+    "rating_normalized": 119
+  },
+  "melee_haste": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+  },
+  "mastery": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+  },
+  "bonus_armor": 0,
+  "lifesteal": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+  },
+  "versatility": 0,
+  "versatility_damage_done_bonus": 0,
+  "versatility_healing_done_bonus": 0,
+  "versatility_damage_taken_bonus": 0,
+  "avoidance": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+  },
+  "attack_power": 795,
+  "main_hand_damage_min": 356.4286,
+  "main_hand_damage_max": 459.4286,
+  "main_hand_speed": 3.6,
+  "main_hand_dps": 113.3135,
+  "off_hand_damage_min": 57.285717,
+  "off_hand_damage_max": 57.285717,
+  "off_hand_speed": 2,
+  "off_hand_dps": 28.642859,
+  "spell_power": 122,
+  "spell_penetration": 2,
+  "spell_crit": {
+    "rating_bonus": 8.5,
+    "value": 18.318098,
+    "rating_normalized": 119
+  },
+  "mana_regen": 125,
+  "mana_regen_combat": 8,
+  "armor": {
+    "base": 0,
+    "effective": 2163
+  },
+  "dodge": {
+    "rating_bonus": 0,
+    "value": 5.5208,
+    "rating_normalized": 0
+  },
+  "parry": {
+    "rating_bonus": 0,
+    "value": 4.96,
+    "rating_normalized": 0
+  },
+  "block": {
+    "rating_bonus": 0,
+    "value": 4.96,
+    "rating_normalized": 0
+  },
+  "ranged_crit": {
+    "rating_bonus": 8.5,
+    "value": 14.5,
+    "rating_normalized": 119
+  },
+  "ranged_haste": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+  },
+  "spell_haste": {
+    "rating_bonus": 0,
+    "value": 0,
+    "rating_normalized": 0
+  },
+  "character": {
+    "key": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/legoat-jamess?namespace=profile-forever-us"
+    },
+    "name": "Legoat",
+    "id": 1018194,
+    "surname": "Jamess",
+    "slug": "legoat-jamess"
+  },
+  "spirit": {
+    "base": 103,
+    "effective": 138
+  },
+  "defense": {
+    "base": 299,
+    "effective": 299
+  },
+  "fire_resistance": {
+    "base": 8,
+    "effective": 8
+  },
+  "shadow_resistance": {
+    "base": 8,
+    "effective": 8
+  },
+  "nature_resistance": {
+    "base": 8,
+    "effective": 8
+  },
+  "arcane_resistance": {
+    "base": 8,
+    "effective": 8
+  },
+  "frost_resistance": {
+    "base": 8,
+    "effective": 8
+  },
+  "movement_speed": 100,
+  "ranged_attack_power": 124,
+  "ranged_damage_min": 32.88572,
+  "ranged_damage_max": 32.88572,
+  "expertise": 0,
+  "off_hand_expertise": 0,
+  "armor_penetration": 0,
+  "spell_healing": 122,
+  "melee_hit": {
+    "rating_bonus": 3,
+    "value": 5,
+    "rating_normalized": 30
+  },
+  "off_hand_hit": {
+    "rating_bonus": 3,
+    "value": 5,
+    "rating_normalized": 30
+  },
+  "ranged_hit": {
+    "rating_bonus": 3,
+    "value": 5,
+    "rating_normalized": 30
+  },
+  "spell_hit": {
+    "rating_bonus": 3,
+    "value": 14,
+    "rating_normalized": 30
+  }
+}

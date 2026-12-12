@@ -1,0 +1,217 @@
+{
+  "_links": {
+    "self": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/legoat-jamess/quests?namespace=profile-forever-us"
+    }
+  },
+  "character": {
+    "key": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/legoat-jamess?namespace=profile-forever-us"
+    },
+    "name": "Legoat",
+    "id": 1018194,
+    "surname": "Jamess",
+    "slug": "legoat-jamess"
+  },
+  "in_progress": [
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/5382?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Doctor Theolen Krastinov, the Butcher",
+      "id": 5382
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/4063?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "The Rise of the Machines",
+      "id": 4063
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/5243?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Houses of the Holy",
+      "id": 5243
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/4866?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Mother's Milk",
+      "id": 4866
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/96322?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "A Revenge Now Bitter",
+      "id": 96322
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/4082?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "KILL ON SIGHT: High Ranking Dark Iron Officials",
+      "id": 4082
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/977?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Are We There, Yeti?",
+      "id": 977
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/7481?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Elven Legends",
+      "id": 7481
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/8280?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Securing the Supply Lines",
+      "id": 8280
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/5214?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "The Great Ezra Grimm",
+      "id": 5214
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/4741?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Wild Guardians",
+      "id": 4741
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/7101?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Towers and Bunkers",
+      "id": 7101
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/7302?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Fallen Sky Lords",
+      "id": 7302
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/7124?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Capture a Mine",
+      "id": 7124
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/7489?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Lethtendris's Web",
+      "id": 7489
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/5086?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Toxic Horrors",
+      "id": 5086
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/5893?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Coldtooth Supplies",
+      "id": 5893
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/95248?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "To the Summit of Eternity",
+      "id": 95248
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/8439?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Conquering Arathi Basin",
+      "id": 8439
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/8930?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "In Search of Anthion",
+      "id": 8930
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/5212?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "The Flesh Does Not Lie",
+      "id": 5212
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/6985?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Irondeep Supplies",
+      "id": 6985
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/92011?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Rubble Rummage",
+      "id": 92011
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/91794?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Flags of Our Forebears",
+      "id": 91794
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/96075?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "In Demand - Blackrock Legal Records",
+      "id": 96075
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/97327?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Blackmaw Pouches",
+      "id": 97327
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/96616?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Herbs for the Bruised and Weary",
+      "id": 96616
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/93952?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Balance Through Strength",
+      "id": 93952
+    }
+  ],
+  "completed": {
+    "href": "https://us.api.blizzard.com/profile/wow/character/legoat-jamess/quests/completed?namespace=profile-forever-us"
+  }
+}
