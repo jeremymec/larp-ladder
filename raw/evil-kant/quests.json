@@ -1,0 +1,140 @@
+{
+  "_links": {
+    "self": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/evil-kant/quests?namespace=profile-forever-us"
+    }
+  },
+  "character": {
+    "key": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/evil-kant?namespace=profile-forever-us"
+    },
+    "name": "Evil",
+    "id": 2680309,
+    "surname": "Kant",
+    "slug": "evil-kant"
+  },
+  "in_progress": [
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/97538?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Pigments for Paints",
+      "id": 97538
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/515?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Elixir of Agony",
+      "id": 515
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/1049?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Compendium of the Fallen",
+      "id": 1049
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/553?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Helcular's Revenge",
+      "id": 553
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/1109?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Going, Going, Guano!",
+      "id": 1109
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/1361?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Regthar Deathgate",
+      "id": 1361
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/676?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "The Hammer May Fall",
+      "id": 676
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/8426?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Battle of Warsong Gulch",
+      "id": 8426
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/201?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Investigate the Camp",
+      "id": 201
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/96259?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Defending the Dead",
+      "id": 96259
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/1221?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Blueleaf Tubers",
+      "id": 1221
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/1196?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "The Sacred Flame",
+      "id": 1196
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/97985?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Thundering Hearts",
+      "id": 97985
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/1712?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Cyclonian",
+      "id": 1712
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/533?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Infiltration",
+      "id": 533
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/1164?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "To Steal From Thieves",
+      "id": 1164
+    },
+    {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/quest/1131?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Steelsnap",
+      "id": 1131
+    }
+  ],
+  "completed": {
+    "href": "https://us.api.blizzard.com/profile/wow/character/evil-kant/quests/completed?namespace=profile-forever-us"
+  }
+}
